@@ -1,0 +1,123 @@
+body{
+    height: auto;
+    width: auto;
+}
+
+nav{
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 10px 20px;
+    width: auto;
+    height: 50px;
+    padding-left: 500px;
+    font-family: Arial, Helvetica, sans-serif;
+/*Nav qui bouge pas */
+    position: sticky;
+    top: 0;
+}
+
+.container1{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.one{
+    margin-top: 30px;
+    margin-left: 90px;
+    height: 500px;
+    width: 400px;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+
+.one i {
+    padding-top: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.two{
+    margin-top: 30px;
+    margin-left: 30px;
+    height: 500px;
+    width: 400px;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+
+h3{
+    margin-left: 150px;
+}
+
+.para{
+    margin-left: 90px;
+}
+
+.container2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+
+.boutonconnect{
+    margin-top: 30px;
+    margin-left: 30px;
+    height: 10px;
+    width: 80px;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+
+.boutoninscription{
+    margin-top: 30px;
+    margin-left: 30px;
+    height: 10px;
+    width: 80px;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+
+.formulaire{
+    margin-top: 30px;
+    margin-left: 30px;
+    height: 200px;
+    width: 300px;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+
+input{
+    margin-top: 5px;
+    background-color: transparent;
+    height: 15px;
+    width: 200px;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+}
+
+a{
+    text-decoration: none;
+}
+
+button{
+    margin-left: 110px;
+}
+
+.oubli{
+    margin-left: 40px;
+}
+
+.condition{
+    margin-left: 20px;
+}

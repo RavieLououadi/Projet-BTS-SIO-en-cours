@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="inscription.css">
+    <!--<link rel="stylesheet" href="basedonnées.php">-->
+    <title>S'inscrire</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <i class="fas fa-connexion">Inscription <a href="accueil.html"></a> </i>
+            <!--<h4>ACCUEIL</h4>-->
+        </nav>
+    </header>
+    <main>
+        <div class="container1">
+            <div class="one">
+                <i class="fas fa-user"></i>
+                <h1>Rejoignez la communauté Blue Life</h1>
+                <p>Créer votre compte pour bénéficier d'un accompagnement
+                    personnalisé et d'outils exclusifs pour votre bien etre.
+                </p>
+                <i class="fas fa-check">Suivi personnalise</i>
+                <p>Carnet de bord et outil de suivie individuel</p>
+                <i class="fas fa-check">Contenus exclusifs</i>
+                <p>Acces aux ressources premium bien adapté à votre cas.</p>
+                <i class="fas fa-check">Communaute bienveillante</i>
+                <p>Possibilité d'échanger avec autrui</p>
+            </div>
+            <div class="two">
+                <h3>Inscription</h3>
+                <p class="para">Devenir membre de Blue life</p>
+                <div class="container2">
+                    <div class="boutonconnect">
+                        <a href="formulaire.html">Connexion</a>
+                    </div>
+                    <div class="boutoninscription">
+                        <a href="inscription.html">Inscription</a>
+                    </div>
+                </div>
+                <div class="formulaire">
+                    <form action="basedonnées.php" method="post">
+                        <label for="name">Nom complet</label><br>
+                        <input type="text" placeholder="Votre nom" name="name" id="name"  required><br>
+                        <label for="mail">Email</label><br>
+                        <input type="email" placeholder="votre@email.com" name="mail" id="mail" required><br>
+                        <label for="motdepasse">Mot de passe</label><br>
+                        <input type="password" placeholder="Bluelife" name="motdepasse" id="motdepasse" required><br>
+                        <label for="confirmer">Confirmer le mot de passe</label>
+                        <input type="password" placeholder="confirmation" name="confirmer" id="confirmer" required>
+                        <!--<h5><a href="passwordoublié.html" class="oubli">Mot de passe oublié ?</a></h5>-->
+                        <button type="submit">Se connecter</button>
+                        <h5 class="condition">Vous avez déjà un compte ? <a href="formulaire.html">Connecter vous</a></h5>
+                    </form>
+                </div>
+                <hr>
+                <p>En continuant , vous accepter nos conditions 
+                    d'utilisation et notre politique de confidentialité
+                    <!--<i class="fas fa-info-circle"></i>-->
+                </p>
+                
+            </div>
+        </div>    
+    </main>
+</body>
+</html>
